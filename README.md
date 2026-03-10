@@ -33,6 +33,6 @@ Automobile sales dataset containing:
 - The market showed steady overall growth with a **CAGR of approximately 3.8%**.
 
 ## Dashboard
-<img width="500" height="500" alt="Screenshot 2026-02-28 162515" src="https://github.com/user-attachments/assets/7e7d36fb-5c41-4750-8f4d-6896f541ce7a" />
-<img width="500" height="500" alt="Screenshot 2026-02-28 162535" src="https://github.com/user-attachments/assets/6f450e16-2881-4803-80ec-ad01b06cb2b9" />
-<img width="500" height="500" alt="Screenshot 2026-02-28 162550" src="https://github.com/user-attachments/assets/1f9b1683-94a4-40be-8db0-5faf99b35497" />
+<img width="700" height="700" alt="Screenshot 2026-02-28 162515" src="https://github.com/user-attachments/assets/7e7d36fb-5c41-4750-8f4d-6896f541ce7a" />
+<img width="700" height="700" alt="Screenshot 2026-02-28 162535" src="https://github.com/user-attachments/assets/6f450e16-2881-4803-80ec-ad01b06cb2b9" />
+<img width="700" height="700" alt="Screenshot 2026-02-28 162550" src="https://github.com/user-attachments/assets/1f9b1683-94a4-40be-8db0-5faf99b35497" />
