@@ -1,4 +1,5 @@
 # Indian Automobile Market Trend Analysis (2019–2024)
+Analyzed 21,000+ vehicle sales records across 7 automobile companies and multiple vehicle segments.
 
 ## Project Overview
 This project analyzes automobile market trends across different vehicle segments and companies. The goal is to understand market growth patterns and identify which segments are driving industry expansion.
@@ -22,9 +23,9 @@ Automobile sales dataset containing:
 ## Analysis Performed
 - Data cleaning and transformation using Power Query
 - Data modeling and relationship building
-- Creation of DAX measures for KPIs
-- Year-over-year growth and CAGR analysis
-- Interactive dashboard creation
+- Created 10+ DAX measures to calculate KPIs such as CAGR (3.81%), YoY growth, and total units sold.
+- Built dashboards with 8+ visualizations showing market share, segment trends, and company performance.
+
 
 ## Key Insights
 - The **SUV segment showed the strongest growth** during the analysis period.
